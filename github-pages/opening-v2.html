@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opening v2</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:ital,wght@0,400;0,700;1,400&family=Big+Shoulders+Stencil+Text:wght@400;700&family=Boldonse&family=Bonheur+Royale&family=Eagle+Lake&family=Felipa&family=Fontdiner+Swanky&family=Great+Vibes&family=Holtwood+One+SC&family=IM+Fell+French+Canon+SC&family=Inknut+Antiqua:wght@400;700&family=Klee+One&family=Kranky&family=Noto+Serif+SC:wght@400;700&family=Otomanopee+One&family=Rubik+Dirt&family=UnifrakturMaguntia&family=Zilla+Slab+Highlight&display=swap" rel="stylesheet">
+
+  <!-- visual parameters -->
+  <!-- editor UI -->
+
+  <!-- 注入布局数据（来自 3001 session），仅当 localStorage 无保存时写入 -->
+  <script>
+    // 种子布局数据 — chip_01 已更新为 tear-b + width:1120px
+    // 仅当 localStorage 无保存或版本不匹配时写入
+    (function(){
+      var KEY='collage_layout_v1', VER='v2';
+      var saved = localStorage.getItem(KEY);
+      if (saved) {
+        try {
+          var d = JSON.parse(saved);
+          // chip_01 수정사항 반영: 저장된 게 있어도 chip_01만 덮어씀
+          d['chip_01'] = {"style":"transform: matrix(0.999986, -0.00523596, 0.00523596, 0.999986, 0, 0); width: 1120px;","className":"chip tear-b"};
+          localStorage.setItem(KEY, JSON.stringify(d));
+          return;
+        } catch(e) {}
+      }
+      localStorage.setItem(KEY, JSON.stringify({
+        "chip_01":{"style":"transform: matrix(0.999986, -0.00523596, 0.00523596, 0.999986, 0, 0); width: 1120px;","className":"chip tear-b"},
+        "chip_02":{"style":"","className":"chip"},
+        "chip_14L":{"style":"","className":"chip"},
+        "chip_08":{"style":"","className":"chip"},
+        "chip_11b":{"style":"","className":"chip"},
+        "chip_09":{"style":"","className":"chip"},
+        "chip_06":{"style":"","className":"chip"},
+        "chip_11":{"style":"","className":"chip"},
+        "chip_15a":{"style":"","className":"chip"},
+        "chip_12a":{"style":"","className":"chip"},
+        "chip_03":{"style":"","className":"chip"},
+        "chip_13":{"style":"","className":"chip"},
+        "chip_12b":{"style":"","className":"chip"},
+        "chip_09b":{"style":"","className":"chip"},
+        "chip_04":{"style":"","className":"chip"},
+        "chip_11c":{"style":"","className":"chip"},
+        "chip_15b":{"style":"","className":"chip"},
+        "chip_10":{"style":"","className":"chip"},
+        "chip_14R":{"style":"","className":"chip"},
+        "text_01":{"style":"\n          font-family: 'Holtwood One SC', serif;\n          font-size: 96px;\n          color: #1A0F14;\n          left: 31px; top: 13px;","className":"collage-text is-works-link"},
+        "text_02":{"style":"\n          font-family: 'Inknut Antiqua', serif;\n          font-size: 64px;\n          letter-spacing: 3px;\n          color: #000000;\n          left: 591px; top: 102px;","className":"collage-text is-works-link"},
+        "text_14a":{"style":"\n          font-family: 'Alegreya SC', Georgia, serif;\n          font-size: 36px;\n          font-weight: 700;\n          letter-spacing: 1px;\n          color: #38262E;\n          left: 31px; top: 157px;\n          width: 76px;\n          white-space: normal;\n          text-align: center;\n          line-height: 1.15;","className":"collage-text is-works-link"},
+        "text_08":{"style":"\n          font-family: 'Klee One', cursive;\n          font-size: 32px;\n          color: #332126;\n          left: 342px; top: 174px;","className":"collage-text"},
+        "text_09":{"style":"\n          font-family: 'Noto Serif SC', 'Songti SC', serif;\n          font-size: 40px;\n          color: #CC1A00;\n          text-align: center;\n          width: 164px;\n          white-space: normal;\n          left: 158px; top: 243px;","className":"collage-text"},
+        "text_11b":{"style":"\n          font-family: 'UnifrakturMaguntia', serif;\n          font-size: 48px;\n          color: #332126;\n          text-align: center;\n          width: 171px;\n          white-space: normal;\n          left: 373px; top: 235px;","className":"collage-text"},
+        "text_06":{"style":"\n          font-family: 'Great Vibes', cursive;\n          font-size: 40px;\n          color: #1A0F14;\n          left: 102px; top: 416px;","className":"collage-text is-works-link"},
+        "text_11":{"style":"\n          font-family: 'Fontdiner Swanky', cursive;\n          font-size: 64px;\n          color: #2244AA;\n          left: 31px; top: 457px;","className":"collage-text"},
+        "text_15a":{"style":"\n          font-family: 'Big Shoulders Stencil Text', sans-serif;\n          font-size: 42px;\n          font-weight: 400;\n          color: #1A1214;\n          text-align: right;\n          width: 515px;\n          white-space: normal;\n          left: 884px; top: 432px;","className":"collage-text is-works-link"},
+        "text_12a":{"style":"\n          font-family: 'Great Vibes', cursive;\n          font-size: 64px;\n          color: #2244AA;\n          left: 1120px; top: 309px;","className":"collage-text"},
+        "text_03":{"style":"\n          font-family: 'Kranky', cursive;\n          font-size: 72px;\n          color: #261A1F;\n          left: 31px; top: 556px;","className":"collage-text is-works-link"},
+        "text_13":{"style":"\n          font-family: 'Rubik Dirt', 'Impact', sans-serif;\n          font-size: 64px;\n          color: #CC1A00;\n          left: 31px; top: 658px;","className":"collage-text"},
+        "text_12b":{"style":"\n          font-family: 'IM Fell French Canon SC', 'Palatino Linotype', serif;\n          font-size: 64px;\n          color: #2244AA;\n          left: 899px; top: 698px;","className":"collage-text"},
+        "text_09b":{"style":"\n          font-family: 'Zilla Slab Highlight', Georgia, serif;\n          font-size: 64px;\n          color: #CC1A00;\n          left: 1070px; top: 742px;","className":"collage-text"},
+        "text_10":{"style":"\n          font-family: 'IM Fell French Canon SC', 'Palatino Linotype', serif;\n          font-size: 32px;\n          letter-spacing: 6px;\n          color: #140A0D;\n          left: 1214px; top: 105px;","className":"collage-text"},
+        "text_04":{"style":"\n          font-family: 'Bonheur Royale', cursive;\n          font-size: 64px;\n          color: #1F141A;\n          left: 520px; top: 756px;","className":"collage-text is-works-link"},
+        "text_11c":{"style":"\n          font-family: 'Felipa', cursive;\n          font-size: 64px;\n          color: #2244AA;\n          left: 773px; top: 806px;","className":"collage-text"},
+        "text_14b":{"style":"\n          font-family: 'Eagle Lake', Georgia, serif;\n          font-size: 40px;\n          letter-spacing: 1px;\n          color: #38262E;\n          text-align: right;\n          width: 134px;\n          white-space: normal;\n          left: 1265px; top: 624px;","className":"collage-text is-works-link"},
+        "text_15b":{"style":"\n          font-family: 'Otomanopee One', Arial, sans-serif;\n          font-size: 40px;\n          color: #332126;\n          left: 31px; top: 822px;","className":"collage-text"}
+      }));
+    })();
+  </script>  <script type="module" crossorigin src="./assets/v2-Ol4Tl6Tv.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/page-tear-DwWUCDdp.js">
+  <link rel="modulepreload" crossorigin href="./assets/eye-navigation-LCM0ek3o.js">
+  <link rel="modulepreload" crossorigin href="./assets/works-eye-motion-BMBCAHas.js">
+  <link rel="stylesheet" crossorigin href="./assets/v2-BkBTf6kg.css">
+</head>
+<body>
+
+  <!-- HOME -->
+  <main id="home" aria-label="个人作品集主页">
+    <div id="collage-stage">
+      <div id="collage-inner">
+
+        <!-- CHIPS -->
+        <div class="chip tear-b" id="chip_01"></div>
+        <div class="chip" id="chip_02"></div>
+        <div class="chip" id="chip_14L"></div>
+        <div class="chip" id="chip_08"></div>
+        <div class="chip" id="chip_11b"></div>
+        <div class="chip" id="chip_09"></div>
+        <div class="chip" id="chip_06"></div>
+        <div class="chip" id="chip_11"></div>
+        <div class="chip" id="chip_15a"></div>
+        <div class="chip" id="chip_12a"></div>
+        <div class="chip" id="chip_03"></div>
+        <div class="chip" id="chip_13"></div>
+        <div class="chip" id="chip_12b"></div>
+        <div class="chip" id="chip_09b"></div>
+        <div class="chip" id="chip_04"></div>
+        <div class="chip" id="chip_11c"></div>
+        <div class="chip" id="chip_15b"></div>
+        <div class="chip" id="chip_10"></div>
+        <div class="chip" id="chip_14R"></div>
+
+        <!-- TEXT PIECES (position/style applied by localStorage via collage-editor) -->
+        <span id="text_01"  class="collage-text is-works-link" data-work="works" style="font-family:'Holtwood One SC',serif;font-size:96px;color:#1A0F14;left:31px;top:13px;">Once upon a time</span>
+        <span id="text_02"  class="collage-text is-works-link" data-work="works" style="font-family:'Inknut Antiqua',serif;font-size:64px;letter-spacing:3px;color:#000000;left:591px;top:102px;">ONCE UPON A TIME</span>
+        <span id="text_14a" class="collage-text is-works-link" data-work="works" style="font-family:'Alegreya SC',Georgia,serif;font-size:36px;font-weight:700;letter-spacing:1px;color:#38262E;left:31px;top:157px;width:76px;white-space:normal;text-align:center;line-height:1.15;">Once upon a time,<br>there<br>was<br>...</span>
+        <span id="text_08"  class="collage-text" style="font-family:'Klee One',cursive;font-size:32px;color:#332126;left:342px;top:174px;">What happened</span>
+        <span id="text_09"  class="collage-text" style="font-family:'Noto Serif SC','Songti SC',serif;font-size:40px;color:#CC1A00;text-align:center;width:164px;white-space:normal;left:158px;top:243px;">a<br>princess</span>
+        <span id="text_11b" class="collage-text" style="font-family:'UnifrakturMaguntia',serif;font-size:48px;color:#332126;text-align:center;width:171px;white-space:normal;left:373px;top:235px;">Again<br>and<br>Again</span>
+        <span id="text_06"  class="collage-text is-works-link" data-work="works" style="font-family:'Great Vibes',cursive;font-size:40px;color:#1A0F14;left:102px;top:416px;">Once upon a time, again.</span>
+        <span id="text_11"  class="collage-text" style="font-family:'Fontdiner Swanky',cursive;font-size:64px;color:#2244AA;left:31px;top:457px;">SOMEONE</span>
+        <span id="text_15a" class="collage-text is-works-link" data-work="works" style="font-family:'Big Shoulders Stencil Text',sans-serif;font-size:42px;font-weight:400;color:#1A1214;text-align:right;width:515px;white-space:normal;left:884px;top:432px;">Once upon a time,<br>again and again and again and again.</span>
+        <span id="text_12a" class="collage-text" style="font-family:'Great Vibes',cursive;font-size:64px;color:#2244AA;left:1120px;top:309px;">I don't know.</span>
+        <span id="text_03"  class="collage-text is-works-link" data-work="works" style="font-family:'Kranky',cursive;font-size:72px;color:#261A1F;left:31px;top:556px;">Once upon a time, there was ...</span>
+        <span id="text_13"  class="collage-text" style="font-family:'Rubik Dirt','Impact',sans-serif;font-size:64px;color:#CC1A00;left:31px;top:658px;">What happened?</span>
+        <span id="text_12b" class="collage-text" style="font-family:'IM Fell French Canon SC','Palatino Linotype',serif;font-size:64px;color:#2244AA;left:899px;top:698px;">I don't know.</span>
+        <span id="text_09b" class="collage-text" style="font-family:'Zilla Slab Highlight',Georgia,serif;font-size:64px;color:#CC1A00;left:1070px;top:742px;">a princess</span>
+        <span id="text_10"  class="collage-text" style="font-family:'IM Fell French Canon SC','Palatino Linotype',serif;font-size:32px;letter-spacing:6px;color:#140A0D;left:1214px;top:105px;">THE END</span>
+        <span id="text_04"  class="collage-text is-works-link" data-work="works" style="font-family:'Bonheur Royale',cursive;font-size:64px;color:#1F141A;left:520px;top:756px;">once upon a time, there wasn't</span>
+        <span id="text_11c" class="collage-text" style="font-family:'Felipa',cursive;font-size:64px;color:#2244AA;left:773px;top:806px;">ANYONE</span>
+        <span id="text_14b" class="collage-text is-works-link" data-work="works" style="font-family:'Eagle Lake',Georgia,serif;font-size:40px;letter-spacing:1px;color:#38262E;text-align:right;width:134px;white-space:normal;left:1265px;top:624px;">Once upon a time</span>
+        <span id="text_15b" class="collage-text" style="font-family:'Otomanopee One',Arial,sans-serif;font-size:40px;color:#332126;left:31px;top:822px;">That's the ?????? of the story.</span>
+        <!-- EYE ASSEMBLY -->
+        <div id="collage-eye" role="button" tabindex="0" aria-label="进入 About">
+          <img class="eye-layer eye-layer--socket" src="./assets/%E7%9C%BC%E7%9C%B6-CN00Zdr8.png" alt="" draggable="false">
+          <img class="eye-layer eye-layer--white"  src="./assets/%E7%9C%BC%E7%99%BD-DHphdsuC.png" alt="" draggable="false">
+          <img id="eye-iris" class="eye-layer eye-layer--iris works-eye-iris" src="./assets/%E7%9C%BC%E7%8F%A0-DiQpPgoA.png" alt="" draggable="false">
+        </div>
+
+      </div><!-- #collage-inner -->
+    </div>
+  </main>
+
+</body>
+</html>
